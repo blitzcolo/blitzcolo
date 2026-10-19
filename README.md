@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 <!--
-**wtflmao/wtflmao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**blitzcolo/blitzcolo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -16,11 +16,11 @@ Here are some ideas to get you started:
 -->
 
 ## who am i ?
-Wtf Lmao.
+blitzcolo.
 
 ## dream or technoblade ?
 Of course Technoblade!
 
 <picture>
-  <img src="https://github.com/wtflmao/metrics/raw/refs/heads/master/github-metrics.svg" alt="Metrics">
+  <img src="https://github.com/blitzcolo/metrics/raw/refs/heads/master/github-metrics.svg" alt="Metrics">
 </picture>
