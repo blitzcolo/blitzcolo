@@ -21,6 +21,9 @@ blitzcolo.
 ## dream or technoblade ?
 Of course Technoblade!
 
+## contact info ?
+email: blitzcolo#protonmail.com
+
 <picture>
   <img src="https://github.com/blitzcolo/metrics/raw/refs/heads/master/github-metrics.svg" alt="Metrics">
 </picture>
